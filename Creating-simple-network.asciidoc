@@ -1,0 +1,46 @@
+### How to create a simple network ?
+
+To start with, we need to initialize a variable of our network.
+
+    NeuralNetwork network;
+
+Then we can assign a new network to it. And after that add 2 neurons with 2 biases. Lets start with:
+- 2 inputs
+- 2 neurons
+- 2 biases
+- 1 output
+
+Assigning neural network:
+
+            network = new NeuralNetwork(2, 1);
+
+Adding 2 neurons for 1 layer:
+
+            network.AddNeuron(new Neuron());
+            network.AddNeuron(new Neuron());
+
+Adding 2 neurons as biases for them:
+
+            network.AddNeuron(new Neuron { InputValue = 1 });
+            network.AddNeuron(new Neuron { InputValue = 1 });
+
+Now we need to create a mappings (connections).
+
+Inputs to 1 layer:
+
+            network.AddConnection(0, 2);
+            network.AddConnection(0, 3);
+            network.AddConnection(1, 2);
+            network.AddConnection(1, 3);
+
+Bias to 1 layer:
+
+            network.AddConnection(4, 2);
+            network.AddConnection(5, 3);
+
+1 layer to output:
+
+            network.AddConnection(2, 6);
+            network.AddConnection(3, 6);
+
+This is it, the network is ready to use.
