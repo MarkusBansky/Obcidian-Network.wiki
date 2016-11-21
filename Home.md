@@ -1,2 +1,3 @@
 ### Welcome to the NauralNetworks wiki!
- Look at menu to start with!
+ 
+To start developing your own neural network, visit [How To Guide](https://github.com/MarkusBansky/NauralNetworks/wiki/Creating-simple-network)!
