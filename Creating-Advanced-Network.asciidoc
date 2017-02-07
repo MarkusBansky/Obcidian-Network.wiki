@@ -1,4 +1,4 @@
-### How to create a simple network ?
+### How to create an Advanced network ?
 
 To start with, we need to initialize a variable of our network.
 
