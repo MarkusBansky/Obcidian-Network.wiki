@@ -1,4 +1,4 @@
-## How to start Guide. Creating your first neural network.
+### How to start Guide. Creating your first neural network.
 
 To start with, we need to initialize our network:
 ```csharp
